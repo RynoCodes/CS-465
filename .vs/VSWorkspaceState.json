@@ -1,7 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\app_server",
+    "\\app_server\\controllers",
+    "\\app_server\\routes"
   ],
-  "SelectedNode": "\\.gitignore",
+  "SelectedNode": "\\app.js",
   "PreviewInSolutionExplorer": false
 }
