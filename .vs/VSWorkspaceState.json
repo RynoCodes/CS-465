@@ -1,15 +1,15 @@
 {
   "ExpandedNodes": [
     "",
-    "\\app_api",
+    "\\app_admin",
+    "\\app_admin\\src",
+    "\\app_admin\\src\\app",
+    "\\app_admin\\src\\assets\\css",
     "\\app_api\\controllers",
     "\\app_api\\routes",
-    "\\app_server",
     "\\app_server\\controllers",
-    "\\app_server\\routes",
-    "\\app_server\\views",
-    "\\data"
+    "\\app_server\\routes"
   ],
-  "SelectedNode": "\\app_server\\controllers\\travel.js",
+  "SelectedNode": "\\app.js",
   "PreviewInSolutionExplorer": false
 }

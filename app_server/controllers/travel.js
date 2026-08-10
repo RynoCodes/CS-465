@@ -6,8 +6,8 @@ const options = {
     method: 'GET',
     headers: {
         'Accept': 'application/json'
-    },
-};
+    }
+}
 /*GET travel view*/
 // const travel = (req, res) => {
 //     res.render('travel', { title: 'Travlr Getaways', trips});
@@ -15,9 +15,9 @@ const options = {
 const travel = async function (req, res, next) {
     //console.log("TRAVEL CONTROLLER BEGIN")
     await fetch(tripsEndpoint, options)
-        .then(res => res.json())
-        .then(json => {
-            let message = mull;
+        .then((res) => res.json())
+        .then((json) => {
+            let message = null;
             if (!(json instanceof Array)) {
                 message = "API lookup error";
                 json = [];
@@ -26,9 +26,9 @@ const travel = async function (req, res, next) {
                     message = "No trips exist in our database!";
                 }
             }
-            res.render("travel", { title: "Travlr Getaways", trips: json, message });
+            res.render("travel", { title: "Travlr Getaways", trips: json, message});
         })
-        .catch(err => res.status(500).send(err.message));
+        .catch((err) => res.status(500).send(err.message));
 };
 
 module.exports = {
