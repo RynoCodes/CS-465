@@ -1,10 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { trips } from '../data/trips';
+//import { trips } from '../data/trips';
 import { TripCard } from '../trip-card/trip-card';
+import { TripData } from '../services/trip-data';
 import { Trip } from '../models/trip';
-import { TripData } from '../services/trip-data'
 import { Router } from '@angular/router';
+import { Authentication } from '../services/authentication';
 
 @Component({
   selector: 'app-trip-listing',
@@ -18,21 +19,29 @@ export class TripListing implements OnInit {
   trips!: Trip[];
   message: string = '';
 
-  constructor(private tripData: TripData, private router: Router) {
+  constructor(
+    private tripData: TripData,
+    private router: Router,
+    private authentication: Authentication
+  ) {
     console.log('trip-listing constructor');
   }
+  public isLoggedIn() {
+    return this.authentication.isLoggedIn();
+  }
+
   public addTrip(): void {
     this.router.navigate(['add-trip']);
   }
+
   private getStuff(): void {
-    this.tripData.getTrips()
-      .subscribe({
+    this.tripData.getTrips().subscribe({
         next: (value: any) => {
           this.trips = value;
           if (value.length > 0) {
             this.message = 'There are ' + value.length + ' trips available.';
           } else {
-            this.message = 'There were no trips retireved from the database.';
+            this.message = 'There were no trips retireved from the database';
           }
           console.log(this.message);
         },

@@ -3,44 +3,76 @@
   "WorkspaceRootPath": "C:\\Users\\jtaka\\travlr\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-listing\\trip-listing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\utils\\jwt-interceptor.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\utils\\jwt-interceptor.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-listing\\trip-listing.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\edit-trip\\edit-trip.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\add-trip\\add-trip.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\edit-trip\\edit-trip.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\add-trip\\add-trip.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-listing\\trip-listing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\authentication.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\services\\authentication.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\login\\login.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\login\\login.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\login\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\login\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\navbar\\navbar.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\navbar\\navbar.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\trip-data.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\services\\trip-data.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\navbar\\navbar.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\navbar\\navbar.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\models\\auth-response.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\models\\auth-response.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\models\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\models\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\storage.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\storage.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_api\\routes\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -51,8 +83,12 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\app_api\\controllers\\authentication.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\authentication.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jtaka\\travlr\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -67,79 +103,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "trip-listing.html",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-08-10T04:54:29.796Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "add-trip.ts",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\add-trip\\add-trip.ts",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\add-trip\\add-trip.ts",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCcAAAANAAAAAAAAAA==",
+              "Title": "app.config.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.config.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.config.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.config.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\app.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-08-10T04:34:48.141Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "edit-trip.ts",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-08-10T04:22:51.424Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "edit-trip.html",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "RelativeToolTip": "app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-08-10T04:03:32.597Z",
+              "WhenOpened": "2026-08-21T01:30:11.67Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "trip-card.html",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.html",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.html",
-              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-08-10T04:04:34.343Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "add-trip.html",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\add-trip\\add-trip.html",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.html",
-              "RelativeToolTip": "app_admin\\src\\app\\add-trip\\add-trip.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-08-10T04:03:16.552Z",
+              "Title": "jwt-interceptor.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\utils\\jwt-interceptor.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\utils\\jwt-interceptor.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\utils\\jwt-interceptor.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\utils\\jwt-interceptor.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-21T01:15:36.16Z",
               "EditorCaption": ""
             },
             {
@@ -150,9 +134,48 @@
               "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\trip-listing.ts",
               "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.ts",
               "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\trip-listing.ts",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAIwB4AAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-08-10T00:57:16.277Z",
+              "WhenOpened": "2026-08-21T01:08:26.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "trip-listing.html",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-08-21T01:07:01.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "trip-card.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-21T01:04:21.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "trip-card.html",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.html",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.html",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-08-21T01:02:42.322Z",
               "EditorCaption": ""
             },
             {
@@ -163,74 +186,204 @@
               "RelativeDocumentMoniker": "app_admin\\src\\app\\app.routes.ts",
               "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.routes.ts",
               "RelativeToolTip": "app_admin\\src\\app\\app.routes.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-08-10T04:43:47.684Z",
+              "WhenOpened": "2026-08-21T00:54:24.981Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "trip-card.ts",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Title": "login.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\login\\login.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\login\\login.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\login\\login.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\login\\login.ts",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvzwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-08-10T04:04:26.957Z",
+              "WhenOpened": "2026-08-21T00:40:53.434Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "trip-data.ts",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\trip-data.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\services\\trip-data.ts",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\trip-data.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\services\\trip-data.ts",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2026-08-10T03:24:23.497Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "app.js",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app.js",
-              "RelativeDocumentMoniker": "app.js",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app.js",
-              "RelativeToolTip": "app.js",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-08-10T03:48:57.12Z",
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\login\\login.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\login\\login.html",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\login\\login.html",
+              "RelativeToolTip": "app_admin\\src\\app\\login\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-08-21T00:10:46.228Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "index.js",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_api\\routes\\index.js",
-              "RelativeDocumentMoniker": "app_api\\routes\\index.js",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_api\\routes\\index.js",
-              "RelativeToolTip": "app_api\\routes\\index.js",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-08-10T03:47:15.201Z",
+              "Title": "app.html",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.html",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.html",
+              "RelativeToolTip": "app_admin\\src\\app\\app.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-08-21T00:09:16.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "authentication.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\authentication.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\services\\authentication.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\authentication.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\services\\authentication.ts",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-20T22:46:35.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "app.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\app.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\app.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-21T00:07:49.763Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "trips.js",
-              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_api\\controllers\\trips.js",
-              "RelativeDocumentMoniker": "app_api\\controllers\\trips.js",
-              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_api\\controllers\\trips.js",
-              "RelativeToolTip": "app_api\\controllers\\trips.js",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHYAAAACAAAAAAAAAA==",
+              "Title": "navbar.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\navbar\\navbar.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\navbar\\navbar.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\navbar\\navbar.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\navbar\\navbar.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-21T00:01:28.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "navbar.html",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\navbar\\navbar.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\navbar\\navbar.html",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\navbar\\navbar.html",
+              "RelativeToolTip": "app_admin\\src\\app\\navbar\\navbar.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-08-20T23:46:41.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "trip-data.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\trip-data.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\services\\trip-data.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\services\\trip-data.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\services\\trip-data.ts",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-20T23:24:04.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "auth-response.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\models\\auth-response.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\models\\auth-response.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\models\\auth-response.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\models\\auth-response.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-20T22:44:59.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "user.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\models\\user.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\models\\user.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\models\\user.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\models\\user.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-20T22:42:28.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "storage.ts",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\storage.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\storage.ts",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_admin\\src\\app\\storage.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\storage.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-08-20T22:38:21.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app.js",
+              "RelativeDocumentMoniker": "app.js",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app.js",
+              "RelativeToolTip": "app.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-08-10T03:37:19.565Z",
+              "WhenOpened": "2026-08-20T21:27:56.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_api\\routes\\index.js",
+              "RelativeDocumentMoniker": "app_api\\routes\\index.js",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_api\\routes\\index.js",
+              "RelativeToolTip": "app_api\\routes\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-08-20T21:26:12.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "authentication.js",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\app_api\\controllers\\authentication.js",
+              "RelativeDocumentMoniker": "app_api\\controllers\\authentication.js",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\app_api\\controllers\\authentication.js",
+              "RelativeToolTip": "app_api\\controllers\\authentication.js",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-08-20T21:14:52.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\jtaka\\travlr\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "C:\\Users\\jtaka\\travlr\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-08-20T15:28:54.958Z",
               "EditorCaption": ""
             }
           ]
